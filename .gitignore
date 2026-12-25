@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+include/
+lib/
+test/
+venv/
+sdkconfig.defaults
+sdkconfig.esp32dev
